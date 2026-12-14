@@ -1,0 +1,18 @@
+# Non-secret page configuration. access_token_env names an env var / GitHub Secret.
+pages:
+  - key: ai_sinhala
+    page_id: "000000000000000"
+    name: "AI Sinhala"
+    access_token_env: FB_TOKEN_AI_SINHALA
+    language: si          # si | en
+    enabled: true
+    slots:
+      morning:   {time: "07:30", categories: [educational_story]}
+      afternoon: {time: "12:30", categories: [tech_news, infographic]}
+      evening:   {time: "19:30", categories: [quiz, creative]}
+    branding:
+      primary: "#0F172A"
+      accent: "#22D3EE"
+      text: "#F8FAFC"
+      logo: assets/logos/ai_sinhala.png
+      handle: "@AISinhala"
