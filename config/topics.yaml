@@ -1,0 +1,35 @@
+# Topic pools. The generator picks the least-recently-used topic for each Page.
+educational_story:
+  - Neural networks explained through how a child learns to recognise a cat
+  - Overfitting explained through a student who memorises past papers
+  - Bias in data explained through the WWII aircraft survivorship story (Abraham Wald)
+  - Decision trees explained through a doctor's diagnosis questions
+  - Alan Turing and the Turing Test
+  - How recommendation systems guess what you want to watch
+  - Linear regression explained through predicting rice prices by season
+  - Data cleaning explained through the Mars Climate Orbiter unit error
+  - Clustering explained through organising a library
+  - What a Large Language Model actually does when it predicts the next word
+infographic:
+  - The data science workflow from question to insight
+  - Supervised vs unsupervised vs reinforcement learning
+  - 5 steps to write a good AI prompt
+  - CPU vs GPU for AI
+  - How a neural network learns (forward pass, loss, backpropagation)
+  - Mean vs median vs mode
+quiz:
+  - History of artificial intelligence
+  - Machine learning basics
+  - Famous computer scientists
+  - Internet and computer facts
+  - Data and statistics concepts
+creative:
+  prediction: [AI in Sri Lankan agriculture in 2035, Classrooms with AI tutors in 2035]
+  myth_vs_fact: [AI will replace all jobs, AI understands like humans do, More data always means better AI]
+  discovery: [AlphaFold and protein folding, Deep Blue vs Garry Kasparov]
+  ai_tool: [Google Gemini for students, Using AI to summarise long documents]
+news_feeds:
+  - https://techcrunch.com/category/artificial-intelligence/feed/
+  - https://www.theverge.com/rss/ai-artificial-intelligence/index.xml
+  - https://blog.google/technology/ai/rss/
+  - https://news.mit.edu/rss/topic/artificial-intelligence2
